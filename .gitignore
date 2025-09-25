@@ -22,3 +22,4 @@ Thumbs.db
 
 # Don't ignore favicon generator (it's useful)
 # generate-favicons.html
+node_modules
